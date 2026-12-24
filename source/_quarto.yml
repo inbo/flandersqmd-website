@@ -98,8 +98,8 @@ flandersqmd:
 website:
   page-footer:
     left: '{{< authors >}}'
-    center: '{{< inbo_info >}}'
-    right: '{{< reference >}}'
+    center: '{{< reference >}}'
+    right: '{{< logo >}}'
   navbar:
     left:
       - text: Cover

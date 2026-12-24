@@ -24,6 +24,7 @@ contributes:
         - shortcodes/colophon.lua
         - shortcodes/footer.lua
         - shortcodes/inbo_info.lua
+        - shortcodes/logo.lua
         - shortcodes/minimal.lua
         - shortcodes/reference.lua
       css: [css/flanders_generic.css]
