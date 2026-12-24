@@ -58,9 +58,6 @@ a:hover{
 .nav-footer a{
   color: var(--link-footer);
 }
-.logo{
-  background-color: #ffffff;
-}
 .quarto-title-meta-heading {
   text-transform: uppercase;
   opacity: .8;
