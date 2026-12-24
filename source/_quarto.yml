@@ -14,7 +14,7 @@ execute:
   echo: false
   freeze: auto
 
-lang: en-GB # nl-BE, fr-FR
+lang: nl-BE #nl-BE # en-GB, fr-FR
 
 bibliography: references.bib
 
@@ -68,6 +68,7 @@ flandersqmd:
         given: Research Institute for Nature and Forest (INBO)
       email: info@inbo.be
       ror: https://ror.org/00j54wy13
+  community: inbo
   year: 9999
   reportnr: 3.14
   cover: media/cover.pdf
@@ -75,7 +76,8 @@ flandersqmd:
   coverdescription: Detail of a leaf. Photo by [Skyler Ewing](https://www.pexels.com/nl-nl/@skyler-ewing-266953?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels) via [Pexels](https://www.pexels.com/nl-nl/foto/hout-natuur-rood-creatief-4599227/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels)
   ordernr: optional order number
   depotnr: optional depot number
-  doi: 10.5281/zenodo.842223
+  doi: 10.5281/zenodo.18714430
+  url: https://inbo.github.io/flandersqmd-website/
   watermark: This is a watermark
   public_report: true
   colophon: true
@@ -95,6 +97,10 @@ flandersqmd:
   cooperationlogo: media/logo.jpg
 
 website:
+  page-footer:
+    left: '{{< authors >}}'
+    center: '{{< reference >}}'
+    right: '{{< logo >}}'
   navbar:
     left:
       - text: Cover
@@ -110,10 +116,14 @@ website:
       - text: Appendices
         file: appendix-first.qmd
     tools:
-      - icon: mastodon
-        href: https://mastodon.online/@inbo
+      - icon: linkedin
+        href: https://www.linkedin.com/company/inbo-research-institute-for-nature-and-forest/
+      - icon: bluesky
+        href: https://bsky.app/profile/inbo.be
       - icon: facebook
         href: https://www.facebook.com/INBOVlaanderen/
+      - icon: instagram
+        href: https://www.instagram.com/inbovlaanderen
       - icon: github
         menu:
           - text: Source Code
@@ -148,6 +158,7 @@ website:
         - equations.md
         - citations.md
         - language.md
+        - html.md
     - section: Code generated content
       contents:
         - code.qmd
@@ -157,3 +168,7 @@ website:
       contents:
         - appendix-first.qmd
         - appendix-second.qmd
+  #column-margin: '{{< client_cooperation >}}'
+
+
+
