@@ -15,6 +15,7 @@ function translation_entity(result, lang, entity)
       result.url = "https://www.vlaanderen.be/inbo"
       result.url_text = "vlaanderen.be/inbo"
       result.logo = "inbo-logo-nl.svg"
+      result.logo = "inbo-logo-nl-w.png"
       result.logo_text = "logo van het "
     elseif (lang == "fr-FR") then
       result.address = "INBO Bruxelles, Herman Teirlinckgebouw, Avenu du Port 88 boîte 73, 1000 Bruxelles"
@@ -26,6 +27,7 @@ function translation_entity(result, lang, entity)
       result.url = "https://www.vlaanderen.be/inbo/en-gb/homepage/"
       result.url_text = "vlaanderen.be/inbo"
       result.logo = "inbo-logo-en.svg"
+      result.logo2 = "inbo-logo-en.svg"
       result.logo_text = "logo de "
     else
       result.address = "INBO Brussels, Herman Teirlinckgebouw, Havenlaan 88 bus 73, 1000 Brussels"
@@ -37,6 +39,7 @@ function translation_entity(result, lang, entity)
       result.url = "https://www.vlaanderen.be/inbo/en-gb/homepage/"
       result.url_text = "vlaanderen.be/inbo"
       result.logo = "inbo-logo-en.svg"
+      result.logo2 = "inbo-logo-en.svg"
       result.logo_text = "logo of the "
     end
     result.email = "info@inbo.be"
