@@ -11,7 +11,7 @@ return {
 --[[add logo]]
     z = z .. '<a href="' .. meta.translation.url .. '">' ..
       '<img src="_extensions/flandersqmd-website/img/' ..
-      meta.translation.logo2 .. " height=60 alt="' ..
+      meta.translation.logo2 .. '" height=60 alt="' ..
       meta.translation.logo_text .. meta.translation.name ..
       ' (INBO)" class = "logo"></a>'
 
